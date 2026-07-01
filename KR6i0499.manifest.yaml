@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6i0499/v1
+canonical_location: https://kanripo.org/bkk/KR6i0499/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說時非時經
+  identifiers:
+    alt_id:
+    - T17n0794b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0794b.xml
+    old_id: T17n0794b
+  edition:
+    short: bkk
+editions:
+- short: 知
+  label: 知
+  source_xml_id: wit1
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 元
+  label: 元
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0499_000.yaml, hash: 'sha256:0cd890c624b5ebc93ec147de60de6c47a258c827aa5f122042a1abce41a94ff8'}
+  - {seq: 1, filename: KR6i0499_001.yaml, hash: 'sha256:1bd38661d4906ec936b38d9bf88142c2302a83bc34fea35c3dfe65a14d48f1e1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0499_001.markers.yaml, hash: 'sha256:2b54fa08329d1f5d6507890ece92ec6752e3a6fd327e160ac3ebfbf286a91094'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0499_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 868
+  label: 佛說時非時經
+  type: juan
+  level: 1
+hash: sha256:36efd8fe2a94448b0818de2566979fec120d78a21574e31db2d027ab7119316a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

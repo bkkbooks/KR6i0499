@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0499/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說時非時經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0794b.xml
+    old_id: T17n0794b
+hash: sha256:0cd890c624b5ebc93ec147de60de6c47a258c827aa5f122042a1abce41a94ff8
