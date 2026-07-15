@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0499/v1
 canonical_location: https://kanripo.org/bkk/KR6i0499/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說時非時經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0499_000.yaml, hash: 'sha256:0cd890c624b5ebc93ec147de60de6c47a258c827aa5f122042a1abce41a94ff8'}
-  - {seq: 1, filename: KR6i0499_001.yaml, hash: 'sha256:1be8751336556c4e8f7a854452acf9c25374a18275d683efa95d8d3193020a34'}
+  - {seq: 1, filename: KR6i0499_001.yaml, hash: 'sha256:c8100697fdd72799256cddd8e8f96d4c6378d19082d325d5a7532f82882c1aa4'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0499_000.markers.yaml, hash: 'sha256:7c91214560c553bf3da55991374bb54a74eacb0262b8760003c9c20d678dbbf2'}
-  - {seq: 1, role: markers, filename: assets/KR6i0499_001.markers.yaml, hash: 'sha256:1183366f70afc6ae2252c810a4fd39e02b81b4995532533cd2ee8c026180ca51'}
+  - {seq: 1, role: markers, filename: assets/KR6i0499_001.markers.yaml, hash: 'sha256:7135df63eb5c13f6f1390f47cc4b9556d3ffe457ad775e85ef7148f70110566f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說時非時經
   type: juan
   level: 1
-hash: sha256:6c20201378ef8c484b967d424aa41b2239d184d8012a093d9f18d5c9a5d2a6d0
+hash: sha256:b35116093a09dead39f13c475604c64ef0a6b1da31397ca5da1a53ee599b4b9f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
